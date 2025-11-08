@@ -9,10 +9,10 @@ public class H2_main {
 		Scanner Input = new Scanner (System.in);
 		System.out.println("Bitte geben Sie 0,1,10 oder 11 ein");
 		int input = Input.nextInt();
-		while (input != 0 || input != 1 || input != 10 || input != 11){
+		while (input != 0 && input != 1 && input != 10 && input != 11){
 			System.out.println("Bitte gebe eine der folgenden Zahlen ein: 0,1,10 oder 11");
 			Input = new Scanner (System.in);
-			Input.nextInt();
+			input = Input.nextInt();
 		} 
 		boolean x = (input == 10 || input == 11);
 		boolean y = (input == 11 || input == 1);
